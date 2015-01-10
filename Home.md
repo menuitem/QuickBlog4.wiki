@@ -15,12 +15,16 @@ This is a demonstration Rails 4 application.
 
 Download:
 
-    git clone git@github.com:menuitem/QuickBlog4.git
+    git clone https://github.com/menuitem/QuickBlog4.git
 
 Install bower components:
 
     bower install
     
-and you are ready to go:
+Run migrations:
+
+	rake db:migrate
+
+And you are ready to go:
 
     rails s
